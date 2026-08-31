@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Learning Zone</title>
+
+
+    <style>
+
+        /* =========================
+           BASIC PAGE SETTINGS
+        ========================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+        }
+
+
+        /* =========================
+           MAIN FLYER
+        ========================== */
+
+        .flyer {
+            max-width: 1000px;
+            margin: 30px auto;
+            background-color: white;
+        }
+
+
+        /* =========================
+           HERO SECTION
+        ========================== */
+
+        .hero {
+            background-color: #0879d1;
+            color: white;
+            padding: 70px 50px;
+            text-align: left;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin: 0;
+        }
+
+        .hero h1 span {
+            color: #ffd000;
+        }
+
+        .hero p {
+            font-size: 20px;
+            line-height: 1.6;
+            max-width: 600px;
+        }
+
+
+        /* =========================
+           BUTTON
+        ========================== */
+
+        .button {
+            display: inline-block;
+            background-color: #ffd000;
+            color: #222222;
+            text-decoration: none;
+            padding: 14px 30px;
+            margin-top: 15px;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .button:hover {
+            background-color: #ffb700;
+        }
+
+
+        /* =========================
+           SERVICES SECTION
+        ========================== */
+
+        .services {
+            padding: 40px;
+        }
+
+        .services h2 {
+            text-align: center;
+            background-color: #ffd000;
+            padding: 15px;
+            margin: 0 auto 35px;
+            max-width: 400px;
+            color: #222222;
+        }
+
+
+        /* =========================
+           CARDS
+        ========================== */
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #07549a;
+            color: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        .card .icon {
+            font-size: 45px;
+        }
+
+        .card h3 {
+            color: #ffd000;
+            font-size: 23px;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+
+        /* =========================
+           CONTACT SECTION
+        ========================== */
+
+        .contact {
+            background-color: #0879d1;
+            color: white;
+            padding: 30px 40px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: #ffd000;
+        }
+
+        .contact p {
+            font-size: 18px;
+            margin: 10px;
+        }
+
+
+        /* =========================
+           SOCIAL LINKS
+        ========================== */
+
+        .social a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+
+        .social a:hover {
+            color: #ffd000;
+        }
+
+
+        /* =========================
+           MOBILE RESPONSIVE DESIGN
+        ========================== */
+
+        @media (max-width: 700px) {
+
+            .hero {
+                padding: 45px 25px;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero p {
+                font-size: 17px;
+            }
+
+            .services {
+                padding: 25px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <div class="flyer">
+
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <h1>
+                Build Your
+                <span>Bright Future</span>
+                With Us!
+            </h1>
+
+            <p>
+                Quality tuition and personal attention
+                to help students learn better, improve
+                their confidence and achieve excellent results.
+            </p>
+
+            <a href="#contact" class="button">
+                Enroll Now
+            </a>
+
+        </section>
+
+
+
+        <!-- SERVICES / PROGRAMS -->
+
+        <section class="services">
+
+            <h2>OUR PROGRAMS</h2>
+
+
+            <div class="cards">
+
+
+                <!-- CARD 1 -->
+
+                <div class="card">
+
+                    <div class="icon">📚</div>
+
+                    <h3>School Subjects</h3>
+
+                    <p>
+                        English, Mathematics, Biology,
+                        Chemistry and Computer Science
+                        with easy explanations.
+                    </p>
+
+                </div>
+
+
+                <!-- CARD 2 -->
+
+                <div class="card">
+
+                    <div class="icon">🎓</div>
+
+                    <h3>Exam Preparation</h3>
+
+                    <p>
+                        Regular tests, practice questions
+                        and exam preparation to improve
+                        student performance.
+                    </p>
+
+                </div>
+
+
+                <!-- CARD 3 -->
+
+                <div class="card">
+
+                    <div class="icon">⭐</div>
+
+                    <h3>Personal Attention</h3>
+
+                    <p>
+                        Small groups and individual
+                        attention to help every student
+                        understand difficult topics.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- CONTACT -->
+
+        <section class="contact" id="contact">
+
+            <h2>JOIN THE LEARNING ZONE</h2>
+
+            <p>📞 Call: 03XX-XXXXXXX</p>
+
+            <p>📍 Karachi, Pakistan</p>
+
+            <p>🕐 Classes: Monday - Friday | 4:00 PM - 6:00 PM</p>
+
+
+            <div class="social">
+
+                <p>Follow Us</p>
+
+                <a href="#">Facebook</a>
+
+                <a href="#">Instagram</a>
+
+                <a href="#">WhatsApp</a>
+
+            </div>
+
+        </section>
+
+
+    </div>
+
+
+</body>
+
+</html>
